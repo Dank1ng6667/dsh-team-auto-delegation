@@ -1,0 +1,4 @@
+- insert:
+    - id: team-auto-delegation
+      name: dsh-team-auto-delegation
+      config: {}

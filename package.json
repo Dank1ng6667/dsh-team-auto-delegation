@@ -1,0 +1,57 @@
+{
+  "name": "dsh-team-auto-delegation",
+  "version": "0.1.0",
+  "description": "Team-scoped subagent delegation guidance and explicit reasoning-effort checks for DeepSeek Harness Agent Teams.",
+  "license": "MIT",
+  "author": "Dank1ng6667",
+  "homepage": "https://github.com/Dank1ng6667/dsh-team-auto-delegation#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dank1ng6667/dsh-team-auto-delegation.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Dank1ng6667/dsh-team-auto-delegation/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "agent-teams",
+    "subagent",
+    "delegation",
+    "reasoning-effort"
+  ],
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale",
+    "assets",
+    "README.md",
+    "README.zh-CN.md",
+    "CHANGELOG.md",
+    "RELEASING.md",
+    "SECURITY.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

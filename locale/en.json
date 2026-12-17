@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Team delegation guard and effort routing",
+    "description": "In Agent Teams sessions only, guides autonomous delegation, requires explicit low, high, or max effort for native subagent calls, and pauses substantive tools on eligible native roots until the first delegation succeeds."
+  }
+}
